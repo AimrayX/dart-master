@@ -1,6 +1,6 @@
-# darts
+# dart-master
 
-![CI](https://github.com/AimrayX/darts/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/AimrayX/dart-master/actions/workflows/ci.yml/badge.svg)
 
 Automatic dart scoring for a home board. Cameras detect each dart, the game is scored and stored per player, and a tablet next to the board shows live scores, stats and rankings. Everything runs on a Raspberry Pi with Docker Compose.
 
@@ -38,8 +38,8 @@ proxy/      Caddy config
 Requirements: Docker with Compose v2.
 
 ```bash
-git clone https://github.com/AimrayX/darts.git
-cd darts
+git clone https://github.com/AimrayX/dart-master.git
+cd dart-master
 cp .env.example .env
 docker compose -f compose.yaml -f compose.dev.yaml up --build
 ```
